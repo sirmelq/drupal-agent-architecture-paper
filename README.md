@@ -54,3 +54,23 @@ drupal-agent-architecture-paper/
 ## Estado
 
 Repositorio conceptual para soporte académico y futura implementación.
+
+## Academic paper
+
+This repository contains the conceptual artifacts associated with the paper:
+
+**Propuesta de arquitectura y diseño de CMS basados en Drupal mediante agentes inteligentes: un enfoque en la ingeniería de prompts**
+
+The repository complements the paper by providing versionable architecture diagrams,
+prompts, ADRs and illustrative scenarios.
+
+## Artifact traceability
+
+| Paper section | Repository artifact |
+|---|---|
+| 8. Propuesta de arquitectura | `docs/arquitectura.md` |
+| 8.2 Vista conceptual | `docs/arquitectura-agente.mmd` |
+| 8.4 Estructura de los prompts | `prompts/prompt-arquitectura-v1.md` |
+| Validación técnica | `prompts/prompt-validacion-v1.md` |
+| Enfoque monoagente | `adr/ADR-001-enfoque-monoagente.md` |
+| 9. Escenario ilustrativo | `examples/escenario-articulo.md` |
