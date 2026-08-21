@@ -1,0 +1,61 @@
+flowchart LR
+
+    U[Arquitecto / Equipo Drupal]
+
+    subgraph INPUT["Entrada de contexto"]
+        R1[Requerimientos funcionales]
+        R2[Requerimientos no funcionales]
+        R3[Restricciones de infraestructura]
+        R4[Theming y sistema de diseño]
+    end
+
+    subgraph AGENT["Agente inteligente de arquitectura"]
+        N[Normalizador de requerimientos]
+        P[Orquestador de prompts]
+        L[Agente basado en LLM]
+        V[Validador técnico]
+    end
+
+    subgraph KNOWLEDGE["Conocimiento y trazabilidad"]
+        KB[Base de conocimiento Drupal]
+        PR[Repositorio de prompts versionables]
+        ADR[Decisiones arquitectónicas / ADR]
+    end
+
+    subgraph OUTPUT["Propuesta arquitectónica"]
+        A1[Arquitectura Drupal]
+        A2[Modelo de contenido y módulos]
+        A3[Cloud / Bare Metal / Híbrido]
+        A4[Performance y escalabilidad]
+        A5[Theming / SDC / Design System]
+    end
+
+    U --> R1
+    U --> R2
+    U --> R3
+    U --> R4
+
+    R1 --> N
+    R2 --> N
+    R3 --> N
+    R4 --> N
+
+    N --> P
+    P --> L
+    PR --> P
+    KB --> L
+
+    L --> V
+    V --> ADR
+
+    V --> A1
+    V --> A2
+    V --> A3
+    V --> A4
+    V --> A5
+
+    A1 --> U
+    A2 --> U
+    A3 --> U
+    A4 --> U
+    A5 --> U
